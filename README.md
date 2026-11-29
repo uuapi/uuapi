@@ -8,31 +8,43 @@
   ████     ████   ██   ██ ██     ██
 ```
 
-`~/github/uuapi — activity telemetry console`
+**`~/github/uuapi — activity telemetry console`**
 
-`● LIVE` · 数据由 GitHub Actions 每日自动生成 · *auto-generated, refreshed daily*
+`● LIVE` &nbsp;·&nbsp; auto-refreshed daily by GitHub Actions &nbsp;·&nbsp; 时区 Asia/Shanghai
+
+</div>
 
 ---
 
-### 📈 `commit heatmap`
-
-<img width="100%" alt="isometric commit calendar" src="https://raw.githubusercontent.com/uuapi/uuapi/main/assets/isocalendar.svg" />
+<div align="center">
 
 ### 🐍 `food chain`
+
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uuapi/uuapi/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uuapi/uuapi/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/uuapi/uuapi/output/github-contribution-grid-snake.svg" />
+  <img width="97%" alt="contribution snake" src="https://raw.githubusercontent.com/uuapi/uuapi/output/github-contribution-grid-snake.svg" />
 </picture>
 
+<sub>喂食时间：每天 00:17 UTC —— 每一格贡献，都是它的口粮</sub>
+
+</div>
+
+<div align="center">
+
 ### 🌌 `nebula`
+
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uuapi/uuapi/main/profile-3d-contrib/profile-night-rainbow.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uuapi/uuapi/main/profile-3d-contrib/profile-green-animate.svg" />
-  <img width="100%" alt="3d contribution graph" src="https://raw.githubusercontent.com/uuapi/uuapi/main/profile-3d-contrib/profile-night-rainbow.svg" />
+  <img width="97%" alt="3d contribution graph" src="https://raw.githubusercontent.com/uuapi/uuapi/main/profile-3d-contrib/profile-night-rainbow.svg" />
 </picture>
+
+<sub>每一次 commit，都被投进夜空 —— 深色模式是彩虹星云，浅色模式是绿色星野</sub>
 
 </div>
 
@@ -42,8 +54,8 @@
 
 ```bash
 $ tail -f /var/log/activity.log
-[ok] heatmap refreshed daily 00:17 UTC
-[ok] snake fed  · nebula rendered
+[ok] snake fed · nebula rendered
+[ok] refresh scheduled · 00:17 UTC daily
 $ █
 ```
 
